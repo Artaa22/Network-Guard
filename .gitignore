@@ -72,3 +72,10 @@ build/
 *.pem
 *.key
 *.crt
+
+# Backend specific
+backend/node_modules/
+backend/.env
+backend/src/database/migrations/
+backend/logs/
+backend/uploads/
